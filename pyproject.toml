@@ -1,0 +1,11 @@
+[project]
+name = "price-etl"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = ["polars", "pydantic", "pytest", "mypy", "pylint"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["src/tests"]

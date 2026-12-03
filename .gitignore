@@ -1,0 +1,13 @@
+# Only these paths belong in the repository.
+/*
+!/.gitignore
+!/.devcontainer/
+!/src/
+!/files/
+!/Dockerfile
+!/pyproject.toml
+!/uv.lock
+!/README.md
+
+__pycache__/
+*.py[cod]
